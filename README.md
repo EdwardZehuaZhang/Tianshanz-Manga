@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/banner.png" alt="Tianshanz Manga, by Edward Zhang" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 ![image info](./cover.png)
 
 # Tianshanz Manga
@@ -71,3 +77,21 @@ Project Link: [https://github.com/EdwardZehuaZhang/Tianshanz-Manga](https://gith
 
 - Special thanks to International Baccalaureate® who have helped to shape this project.
 - Appreciation to the developers and designers who have utilized Figma Community who I stole ideas from.
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com"><img src=".github/assets/footer.png" alt="Edward Zhang, built in Singapore" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://edwardzehuazhang.com">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/EdwardZehuaZhang">GitHub</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.kelin.studio">Kelin Studio</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://edwardzehuazhang.com">Edward Zhang</a> in Singapore.</sub>
+</p>
+<!-- ez-footer:end -->
